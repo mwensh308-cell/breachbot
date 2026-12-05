@@ -11,8 +11,9 @@ COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY bot.py ./
+COPY boot.py ./
 COPY breachbot ./breachbot
 
-CMD ["python", "bot.py"]
+CMD ["python", "-u", "boot.py"]
 
 EXPOSE 8080
